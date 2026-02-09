@@ -1,0 +1,11 @@
+{
+  "name":"github-activity",
+  "version":"1.0.0",
+  "dependencies": {
+    "commander": "^14.0.3"
+  },
+  "type": "module",
+  "bin": {
+    "github-activity": "./github-activity.js"
+  }
+}
